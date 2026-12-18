@@ -4,7 +4,7 @@
 
 店舗・商品のデータは、姉妹アプリのダッシュボードと共通です（読み取り専用で参照）：[handmade-dashboard-showcase](https://github.com/matuiti/handmade-dashboard-showcase)
 
-> このリポジトリは、実際に運用中のアプリのコードを、ポートフォリオ用に匿名化して公開したものです。開発時のコミット履歴は非公開のリポジトリにあり、ここには1つのコミットにまとめて載せています。公開しているのは2026年10月初めの時点のコードで、その後の変更（本番への切り替えなど）は含まれていません。
+> このリポジトリは、実際に運用中のアプリのコードを、ポートフォリオ用に匿名化して公開したものです。開発時のコミット履歴（マージ済みのPR 48件、2026年11月末時点）は非公開のリポジトリにあり、ここには1つのコミットにまとめて載せています。公開しているのは2026年10月初めの時点のコードで、その後の変更（本番への切り替えなど）は含まれていません。
 
 ## デモ
 
@@ -40,7 +40,7 @@
 
 ## 技術スタック
 
-Next.js（App Router） / TypeScript / Tailwind CSS v4 / shadcn/ui / Auth.js v5（Google Provider） / Google Sheets API / Google Drive API / Vercel
+Next.js（App Router） / TypeScript / Tailwind CSS v4 / shadcn/ui / Auth.js v5（Google Provider） / Google Sheets API / Google Drive API / Vercel（本番は2026年11月にNetlifyへ移行）
 
 ## ドキュメント
 
